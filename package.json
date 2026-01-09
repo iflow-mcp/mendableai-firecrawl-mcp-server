@@ -1,5 +1,5 @@
 {
-  "name": "firecrawl-mcp",
+  "name": "@iflow-mcp/mendableai-firecrawl-mcp-server",
   "version": "3.7.4",
   "description": "MCP server for Firecrawl web scraping integration. Supports both cloud and self-hosted instances. Features include web scraping, search, batch processing, structured data extraction, and LLM-powered content analysis.",
   "type": "module",
